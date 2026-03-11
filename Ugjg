@@ -1,0 +1,5 @@
+# 🚀 NO LOAD (DNSTT) - Gumagana kahit walang data package
+dnstt://8.8.8.8?domain=www.google.com&key=hiddify123&obfuscation=true&padding=true#🇺🇸 DNSTT Google (No Load)
+dnstt://1.1.1.1?domain=cloudflare.com&key=cf2026&obfuscation=true&padding=true#🇺🇸 DNSTT Cloudflare (No Load)
+dnstt://208.67.222.222?domain=opendns.com&key=od2026&obfuscation=true&padding=true#🇺🇸 DNSTT OpenDNS
+dnstt://auto?domain=facebook.com&key=phcustom&obfuscation=true&padding=true#🇵🇭 DNSTT PH Optimized
